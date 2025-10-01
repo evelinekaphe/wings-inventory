@@ -1,0 +1,24 @@
+.hc-nav {
+  background: #fff;
+  border-bottom: 3px solid #c40000;
+  display: flex;
+  gap: 0.25rem;
+  justify-content: center;
+  padding: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.hc-nav button {
+  background: #c40000;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.hc-nav button.active {
+  outline: 3px solid #fff;
+  box-shadow: 0 0 0 2px #c40000;
+}

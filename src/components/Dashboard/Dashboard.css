@@ -1,0 +1,19 @@
+.dash {
+  color: #c40000;
+  text-align: center;
+}
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.dash-card {
+  border: 2px solid #c40000;
+  background: #fff;
+  padding: 1rem;
+}
+.dash-card h3 { margin: 0 0 0.5rem 0; }
+.dash-card p { font-size: 1.4rem; margin: 0; font-weight: bold; }

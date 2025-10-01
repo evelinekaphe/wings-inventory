@@ -1,0 +1,16 @@
+.hc-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: -80px; /* hidden */
+  background: #c40000;
+  color: #fff;
+  text-align: center;
+  padding: 0.6rem;
+  transition: bottom 240ms ease;
+  z-index: 1000;
+}
+
+.hc-footer.visible {
+  bottom: 0;
+}

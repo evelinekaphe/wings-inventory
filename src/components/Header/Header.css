@@ -1,0 +1,12 @@
+.hc-header {
+  background: #c40000; /* red */
+  color: #fff; /* white */
+  padding: 1rem;
+  text-align: center;
+}
+
+.hc-header .subtitle {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: #fff;
+}

@@ -1,0 +1,18 @@
+.reporting { color: #c40000; }
+
+.report-list { max-width: 1000px; margin: 0 auto; display: grid; gap: 0.5rem; }
+
+.report-row {
+  display:flex; justify-content:space-between; align-items:center;
+  border:2px solid #c40000; padding:0.6rem; background:#fff;
+}
+
+.indicator { display:flex; align-items:center; gap:0.5rem; }
+
+.red-dot, .ok-dot {
+  width: 16px; height: 16px; border-radius: 50%;
+  display:inline-block; border: 2px solid #c40000;
+}
+
+.red-dot { background: #c40000; }
+.ok-dot { background: #fff; }
