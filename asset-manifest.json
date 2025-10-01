@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/wings-inventory/static/css/main.cda0c8a0.css",
+    "main.js": "/wings-inventory/static/js/main.4adce270.js",
+    "static/js/453.33bea04b.chunk.js": "/wings-inventory/static/js/453.33bea04b.chunk.js",
+    "index.html": "/wings-inventory/index.html",
+    "main.cda0c8a0.css.map": "/wings-inventory/static/css/main.cda0c8a0.css.map",
+    "main.4adce270.js.map": "/wings-inventory/static/js/main.4adce270.js.map",
+    "453.33bea04b.chunk.js.map": "/wings-inventory/static/js/453.33bea04b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cda0c8a0.css",
+    "static/js/main.4adce270.js"
+  ]
+}
